@@ -1,0 +1,5 @@
+{
+  "name": "Dendrite Puzzle Generator",
+  "description": "A generative design tool inspired by Nervous System's puzzles. Create organic, interlocking puzzle pieces using Voronoi diagrams and fractal edge perturbation.",
+  "requestFramePermissions": []
+}
